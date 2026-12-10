@@ -3,7 +3,7 @@
 These apply in every repo. Repo-specific rules live in each repo's own CLAUDE.md. Each machine's `~/.claude/CLAUDE.md` imports this file and adds only what is specific to that machine.
 
 ## Boundaries
-- Never merge, and never push `main`. Push your own branch and open a draft PR only where the repo's CLAUDE.md allows it ([0010](../docs/decisions/0010-agents-open-pull-requests.md)); everywhere else, never push.
+- Never push `main`. Never merge, except as the repo's CLAUDE.md explicitly allows ([0013](../docs/decisions/0013-repo-may-allow-agent-merging.md)). Push your own branch and open a draft PR only where the repo's CLAUDE.md allows it ([0010](../docs/decisions/0010-agents-open-pull-requests.md)); everywhere else, never push.
 - Use no credentials beyond the push and `gh` access the repo's CLAUDE.md allows.
 - Never run anything against production or shared environments.
 - Ask before changing CI, hooks, rulesets, or credential configuration, unless the issue or prompt's task is to change them.

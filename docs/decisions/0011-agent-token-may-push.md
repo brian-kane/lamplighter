@@ -1,6 +1,6 @@
 # 0011: The agent's token may push where a repo has no deploy key
 
-Status: Accepted
+Status: Accepted; "never ... merges" is superseded by [0013](0013-repo-may-allow-agent-merging.md)
 
 Date: 2026-11-14
 
